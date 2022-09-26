@@ -1,4 +1,4 @@
-🏠  [Home](https://github.com/vanillabrain/vanillameta/wiki)
+🏠  [Home](https://github.com/vanillabrain/vanillameta/wiki/%F0%9F%8F%A0-Home)
 
 💼 [Team Rules](https://github.com/vanillabrain/vanillameta/wiki/%F0%9F%92%BC-Team-Rules)
 
