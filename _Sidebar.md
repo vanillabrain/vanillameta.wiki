@@ -8,4 +8,4 @@
 
 ⚙️  [DB Schema](https://github.com/vanillabrain/vanillameta/wiki/%E2%9A%99%EF%B8%8F-DB-Schema)
 
-[Requiremnets](https://github.com/vanillabrain/vanillameta/wiki/%E2%9A%99%EF%B8%8F-Requirements)
+✅ [Requiremnets](https://github.com/vanillabrain/vanillameta/wiki/%E2%9A%99%EF%B8%8F-Requirements)
