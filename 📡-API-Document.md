@@ -1,3 +1,3 @@
-Link: https://app.gitbook.com/s/8jn0c5kwnbGPKPzO0aHB/reference/vanillameta-login-api 
+Link: https://undefined-410.gitbook.io/copy-of-api-docs-1/
 
 API 추가예정
