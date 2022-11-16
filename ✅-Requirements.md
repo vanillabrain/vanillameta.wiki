@@ -2,8 +2,6 @@
 
 ## Essential Feature
 
----
-
 ### 회원 로그인
 
 - Id와 비밀번호로 로그인 할 수 있도록 함.
@@ -49,8 +47,6 @@
     - Multer 사용
 
 ## Optional Feature
-
----
 
 ### 소셜 회원 로그인
 
