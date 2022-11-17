@@ -11,6 +11,7 @@
     - JWT, 쿠키 사용
         - 로그인시 Access, RefreshToken 발행, RefreshToken 테이블에 정보 저장.
         - Access 토큰은 로컬 state에, Refresh 토큰은 쿠키로 저장.
+        - react-cookie lib 사용
 
 ### 회원 가입
 
@@ -47,7 +48,7 @@
 
 - 마이페이지에서 프로필 드레그하여 사진을 변경할 수 있다.
     - Multer 사용
-    - Dropzone 사용
+    - Dropzone lib 사용
 
 ## Optional Feature
 
