@@ -9,7 +9,6 @@
 
 - Id와 비밀번호로 로그인 할 수 있도록 함.
     - JWT, 쿠키 사용
-        - 계정 동시접속 제한.
         - 로그인시 Access, RefreshToken 발행, RefreshToken 테이블에 정보 저장.
         - Access 토큰은 로컬 state에, Refresh 토큰은 쿠키로 저장.
 
@@ -50,6 +49,10 @@
     - Multer 사용
 
 ## Optional Feature
+
+### 일반 회원 로그인
+- Id와 비밀번호로 로그인 할 수 있도록 함.
+    - 계정 동시접속 제한.
 
 ### 소셜 회원 로그인
 
